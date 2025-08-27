@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "khadsall@test.com",
+      "password": "12345678",
+      "role": "administrateur"
+    },
+    {
+      "id": 2,
+      "email": "khaddiop@test.com",
+      "password": "12345678",
+      "role": "service_client"
+    },
+    {
+      "id": 3,
+      "email": "adamniag@test.com",
+      "password": "12345678",
+      "role": "utilisateur_externe"
+    }
+  ],
+  "roles": {
+    "administrateur": ["read_all", "write_all", "delete_all", "manage_users", "read_client_data", "update_client_data"],
+    "service_client": ["read_client_data", "update_client_data"],
+    "utilisateur_externe": ["read_public_data"]
+  }
+}
