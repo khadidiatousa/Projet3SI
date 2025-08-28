@@ -3,15 +3,32 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node tests/test_basic_rbac.js",
+    "test:all": "node tests/run_all_tests.js",
+    "test:advanced": "node tests/test_advanced_mfa.js",
+    "test:interactive": "node tests/test_mfa_interactive.js",
+    "test:access": "node tests/test_mfa_access.js",
+    "test:status": "node tests/check_mfa_status.js",
+    "demo": "node tests/demo.js",
+    "generate:mfa": "node tests/generate_test_mfa_key.js",
+    "totp": "node tests/totp_generator.js",
+    "start": "node server.js",
+    "dev": "node server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "axios": "^1.11.0",
     "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.1",
     "express": "^5.1.0",
-    "jsonwebtoken": "^9.0.2"
+    "express-rate-limit": "^8.0.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^7.0.5",
+    "qrcode": "^1.5.4",
+    "speakeasy": "^2.0.0"
   }
 }

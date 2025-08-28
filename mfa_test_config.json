@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2025-08-28T16:49:45.181Z",
+  "account": "RBAC-App (khadsall@test.com)",
+  "secret": "KJUDS6CRNZNUOMDHGRWWCUC6NRYCUQJMN53HOJLVEZDHC4KDMZZA",
+  "otpauthUrl": "otpauth://totp/RBAC-App%20(khadsall%40test.com)?secret=KJUDS6CRNZNUOMDHGRWWCUC6NRYCUQJMN53HOJLVEZDHC4KDMZZA",
+  "testToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6Ik...",
+  "instructions": [
+    "1. Ouvrir Google Authenticator",
+    "2. Ajouter compte > Saisir clé",
+    "3. Nom: RBAC-App (khadsall@test.com)",
+    "4. Clé: KJUDS6CRNZNUOMDHGRWWCUC6NRYCUQJMN53HOJLVEZDHC4KDMZZA",
+    "5. Type: Basé sur le temps"
+  ]
+}

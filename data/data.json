@@ -3,25 +3,47 @@
     {
       "id": 1,
       "email": "khadsall@test.com",
-      "password": "12345678",
-      "role": "administrateur"
+      "password": "$2b$12$k4cq6c/UOnN2I3klLR5E/ehrhUD4NRsdj/ninN.TI11oJgsO8UGHO",
+      "role": "administrateur",
+      "mfaEnabled": true,
+      "mfaSecret": "KJUDS6CRNZNUOMDHGRWWCUC6NRYCUQJMN53HOJLVEZDHC4KDMZZA"
     },
     {
       "id": 2,
       "email": "khaddiop@test.com",
-      "password": "12345678",
-      "role": "service_client"
+      "password": "$2b$12$k4cq6c/UOnN2I3klLR5E/ehrhUD4NRsdj/ninN.TI11oJgsO8UGHO",
+      "role": "service_client",
+      "mfaEnabled": false,
+      "mfaSecret": null
     },
     {
       "id": 3,
       "email": "adamniag@test.com",
-      "password": "12345678",
-      "role": "utilisateur_externe"
+      "password": "$2b$12$k4cq6c/UOnN2I3klLR5E/ehrhUD4NRsdj/ninN.TI11oJgsO8UGHO",
+      "role": "utilisateur_externe",
+      "mfaEnabled": false,
+      "mfaSecret": null
     }
   ],
   "roles": {
-    "administrateur": ["read_all", "write_all", "delete_all", "manage_users", "read_client_data", "update_client_data"],
-    "service_client": ["read_client_data", "update_client_data"],
-    "utilisateur_externe": ["read_public_data"]
+    "administrateur": [
+      "read_all",
+      "write_all",
+      "delete_all",
+      "manage_users",
+      "read_client_data",
+      "update_client_data",
+      "enable_mfa",
+      "disable_mfa"
+    ],
+    "service_client": [
+      "read_client_data",
+      "update_client_data",
+      "enable_mfa"
+    ],
+    "utilisateur_externe": [
+      "read_public_data",
+      "enable_mfa"
+    ]
   }
 }
